@@ -950,9 +950,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 26,
-    "current_price": 270.4700012207031,
-    "current_pnl_pct": -0.2
+    "days_held": 33,
+    "current_price": 275.510009765625,
+    "current_pnl_pct": 1.66
   },
   {
     "id": "KO_2026-11-05",
@@ -979,9 +979,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 16,
-    "current_price": 96.98999786376953,
-    "current_pnl_pct": 0.19
+    "days_held": 23,
+    "current_price": 97.4000015258789,
+    "current_pnl_pct": 0.61
   },
   {
     "id": "ABBV_2026-11-09",
@@ -1008,9 +1008,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 12,
-    "current_price": 286.20001220703125,
-    "current_pnl_pct": -2.01
+    "days_held": 19,
+    "current_price": 291.8800048828125,
+    "current_pnl_pct": -0.07
   },
   {
     "id": "V_2026-11-12",
@@ -1066,9 +1066,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 8,
-    "current_price": 1347.1099853515625,
-    "current_pnl_pct": -5.69
+    "days_held": 15,
+    "current_price": 1392.3800048828125,
+    "current_pnl_pct": -2.52
   },
   {
     "id": "BRK-B_2026-11-16",
@@ -1095,9 +1095,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 5,
-    "current_price": 570.0,
-    "current_pnl_pct": -4.22
+    "days_held": 12,
+    "current_price": 580.7899780273438,
+    "current_pnl_pct": -2.41
   },
   {
     "id": "MRK_2026-11-17",
@@ -1151,9 +1151,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 2,
-    "current_price": 169.3699951171875,
-    "current_pnl_pct": 0.63
+    "days_held": 9,
+    "current_price": 172.86000061035156,
+    "current_pnl_pct": 2.7
   },
   {
     "id": "WMT_2026-11-20",
@@ -1180,6 +1180,8 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 1
+    "days_held": 8,
+    "current_price": 133.1300048828125,
+    "current_pnl_pct": 2.16
   }
 ]
