@@ -945,12 +945,12 @@
     "emp_p_target_10pct": null,
     "emp_p_stop_8pct": null,
     "tesi_breve": "Il regime di mercato \u00e8 'range' con volatilit\u00e0 media (VIX=18.8) e 'risk mode off', suggerendo una preferenza per asset difensivi e a bassa correlazione con il mercato. JNJ, con un beta di categoria 'low' (correlazione 90g vs SPY di -0.271), si adatta perfettamente a questo contesto. Il suo score tecn",
-    "status": "OPEN",
-    "close_date": null,
-    "close_price": null,
-    "close_reason": null,
-    "pnl_pct": null,
-    "days_held": 40,
+    "status": "CLOSED_STOP",
+    "close_date": "2026-12-10",
+    "close_price": 257.46,
+    "close_reason": "STOP",
+    "pnl_pct": -5.0,
+    "days_held": 45,
     "current_price": 268.2900085449219,
     "current_pnl_pct": -1.0
   },
@@ -979,9 +979,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 30,
-    "current_price": 95.72000122070312,
-    "current_pnl_pct": -1.13
+    "days_held": 37,
+    "current_price": 94.18000030517578,
+    "current_pnl_pct": -2.72
   },
   {
     "id": "ABBV_2026-11-09",
@@ -1008,9 +1008,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 26,
-    "current_price": 289.54998779296875,
-    "current_pnl_pct": -0.87
+    "days_held": 33,
+    "current_price": 290.7799987792969,
+    "current_pnl_pct": -0.45
   },
   {
     "id": "V_2026-11-12",
@@ -1066,9 +1066,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 22,
-    "current_price": 1424.0699462890625,
-    "current_pnl_pct": -0.3
+    "days_held": 29,
+    "current_price": 1374.8599853515625,
+    "current_pnl_pct": -3.74
   },
   {
     "id": "BRK-B_2026-11-16",
@@ -1090,12 +1090,12 @@
     "emp_p_target_10pct": null,
     "emp_p_stop_8pct": null,
     "tesi_breve": "Il regime di mercato attuale \u00e8 di 'range' con volatilit\u00e0 media (VIX=20.93) e un 'risk mode: off', suggerendo un ambiente che premia la stabilit\u00e0 e la qualit\u00e0. BRK-B, con un beta molto basso (0.095 vs SPY), si posiziona come un'opzione difensiva ideale. Il suo score tecnico \u00e8 elevato (86.5/100), \u00e8 so",
-    "status": "OPEN",
-    "close_date": null,
-    "close_price": null,
-    "close_reason": null,
-    "pnl_pct": null,
-    "days_held": 19,
+    "status": "CLOSED_STOP",
+    "close_date": "2026-12-10",
+    "close_price": 565.37,
+    "close_reason": "STOP",
+    "pnl_pct": -5.0,
+    "days_held": 24,
     "current_price": 581.9500122070312,
     "current_pnl_pct": -2.21
   },
@@ -1151,9 +1151,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 16,
-    "current_price": 175.8800048828125,
-    "current_pnl_pct": 4.5
+    "days_held": 23,
+    "current_price": 173.05999755859375,
+    "current_pnl_pct": 2.82
   },
   {
     "id": "WMT_2026-11-20",
@@ -1175,12 +1175,12 @@
     "emp_p_target_10pct": null,
     "emp_p_stop_8pct": null,
     "tesi_breve": "Nel regime attuale di mercato bear-volatile (SPY -3.09% vs MA200, VIX=30.1), Walmart (WMT) si presenta come una scelta difensiva robusta. Il suo score tecnico regime-aware \u00e8 90.2/100, indicando una buona resilienza. Ha mostrato un forte momentum a 1 mese (+8.69%) e 3 mesi (+23.66%), superando ampiam",
-    "status": "OPEN",
-    "close_date": null,
-    "close_price": null,
-    "close_reason": null,
-    "pnl_pct": null,
-    "days_held": 15,
+    "status": "CLOSED_STOP",
+    "close_date": "2026-12-10",
+    "close_price": 123.79,
+    "close_reason": "STOP",
+    "pnl_pct": -5.0,
+    "days_held": 20,
     "current_price": 126.76000213623047,
     "current_pnl_pct": -2.72
   }
