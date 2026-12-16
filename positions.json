@@ -1183,5 +1183,32 @@
     "days_held": 20,
     "current_price": 126.76000213623047,
     "current_pnl_pct": -2.72
+  },
+  {
+    "id": "COST_2026-12-16",
+    "ticker": "COST",
+    "company_name": "Costco Wholesale Corp",
+    "sector": "Consumer Defensive",
+    "entry_date": "2026-12-16",
+    "entry_price": 1018.72,
+    "stop_loss_price": 967.78,
+    "take_profit_price": 1100.22,
+    "stop_loss_pct": -5.0,
+    "take_profit_pct": 8.0,
+    "risk_reward": 1.6,
+    "conviction": 92,
+    "regime_at_entry": "bear-quiet",
+    "vix_at_entry": 24.33,
+    "orizzonte_giorni": 45,
+    "beta_categoria": "low (corr SPY <0.5)",
+    "emp_p_target_10pct": null,
+    "emp_p_stop_8pct": null,
+    "tesi_breve": "In un contesto di regime bear-quiet con SPY a -5.39% rispetto alla MA200 e VIX a 24.33, COST mostra un profilo difensivo eccezionale con score tecnico di 100.0/100 e una correlazione a 90 giorni vs SPY pari a -0.021 (low beta). Nonostante un calo mensile del -5.65% e a -8.92% dai massimi a 52 settim",
+    "status": "OPEN",
+    "close_date": null,
+    "close_price": null,
+    "close_reason": null,
+    "pnl_pct": null,
+    "days_held": null
   }
 ]
