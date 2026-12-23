@@ -1212,5 +1212,32 @@
     "days_held": 3,
     "current_price": NaN,
     "current_pnl_pct": NaN
+  },
+  {
+    "id": "BRK-B_2026-12-23",
+    "ticker": "BRK-B",
+    "company_name": "Berkshire Hathaway Inc.",
+    "sector": "Financial Services",
+    "entry_date": "2026-12-23",
+    "entry_price": 586.75,
+    "stop_loss_price": 557.41,
+    "take_profit_price": 633.69,
+    "stop_loss_pct": -5.0,
+    "take_profit_pct": 8.0,
+    "risk_reward": 1.6,
+    "conviction": 82,
+    "regime_at_entry": "range",
+    "vix_at_entry": 17.31,
+    "orizzonte_giorni": 45,
+    "beta_categoria": "low (corr SPY <0.5)",
+    "emp_p_target_10pct": null,
+    "emp_p_stop_8pct": null,
+    "tesi_breve": "In un regime di mercato laterale (range) con VIX a 17.31 e risk-mode off, BRK-B offre il profilo risk-adjusted ideale grazie a una bassa correlazione con SPY (0.233) e una volatilit\u00e0 contenuta al 15.27%. Il titolo mostra un solido momentum a breve (1S=5.12%, 1M=2.51%) e si trova sopra la MA50 e la M",
+    "status": "OPEN",
+    "close_date": null,
+    "close_price": null,
+    "close_reason": null,
+    "pnl_pct": null,
+    "days_held": null
   }
 ]
