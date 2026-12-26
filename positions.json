@@ -1151,9 +1151,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 30,
-    "current_price": NaN,
-    "current_pnl_pct": NaN
+    "days_held": 37,
+    "current_price": 176.49000549316406,
+    "current_pnl_pct": 4.86
   },
   {
     "id": "WMT_2026-11-20",
@@ -1209,9 +1209,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": 3,
-    "current_price": NaN,
-    "current_pnl_pct": NaN
+    "days_held": 10,
+    "current_price": 1051.81005859375,
+    "current_pnl_pct": 3.25
   },
   {
     "id": "BRK-B_2026-12-23",
@@ -1238,7 +1238,9 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": null
+    "days_held": 3,
+    "current_price": 587.8400268554688,
+    "current_pnl_pct": 0.19
   },
   {
     "id": "AAPL_2026-12-25",
@@ -1265,6 +1267,6 @@
     "close_price": null,
     "close_reason": null,
     "pnl_pct": null,
-    "days_held": null
+    "days_held": 1
   }
 ]
